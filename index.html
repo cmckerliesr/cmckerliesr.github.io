@@ -6,44 +6,216 @@
 <meta name="description" content="Home - Craig McKerlie, Senior Technical Writer and Business Analyst.">
 <title>Home | Craig McKerlie</title>
 <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-<header class="site-header"><div class="header-inner">
-<a class="brand" href="index.html">CRAIG MCKERLIE</a>
-<p class="tagline">Senior Technical Writer | Business Analyst | Documentation Strategy</p>
-<nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="expertise.html">Expertise</a>
-        <a href="experience.html">Experience</a>
-        <a href="samples.html">Work Samples</a>
-        <a href="contact.html">Contact</a></nav>
-</div></header>
 
+<style>
+/* Homepage profile photograph */
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image {
+    flex: 0 0 190px;
+    text-align: right;
+}
+
+.profile-photo {
+    width: 190px;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    display: block;
+}
+
+/* Responsive mobile layout */
+
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .hero-image {
+        flex: none;
+        text-align: center;
+    }
+
+    .profile-photo {
+        margin: 0 auto;
+        width: 160px;
+        height: 175px;
+    }
+
+    .hero-text {
+        width: 100%;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
+
+<a class="brand" href="index.html">CRAIG MCKERLIE</a>
+
+<p class="tagline">Senior Technical Writer | Business Analyst | Documentation Strategy</p>
+
+<nav class="nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="expertise.html">Expertise</a>
+<a href="experience.html">Experience</a>
+<a href="samples.html">Work Samples</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</div>
+</header>
 
 <main>
-<section class="hero"><div class="container" style="padding-top:0;padding-bottom:0">
-<p class="eyebrow">Professional Portfolio</p>
-<h1>Technical documentation that makes complex work clear, usable, and actionable.</h1>
-<p class="lead">I am a Senior Technical Writer and Business Analyst with 30+ years of experience supporting software, enterprise IT, cybersecurity, government, engineering, and manufactured products.</p>
-<div class="hero-actions"><a class="button" href="samples.html">Explore Work Samples</a><a class="button secondary" href="experience.html">View Experience</a></div>
-</div></section>
-<div class="container">
-<section class="section"><h2 class="section-heading">A broad documentation background</h2><div class="grid">
-<article class="card"><h3>Technical Writing</h3><p>User guides, procedures, technical references, implementation documentation, and customer-facing content.</p></article>
-<article class="card"><h3>Cybersecurity &amp; Compliance</h3><p>Security and compliance documentation supporting NIST, FedRAMP, CMMC-related, and government IT environments.</p></article>
-<article class="card"><h3>Business Analysis</h3><p>Requirements gathering, stakeholder collaboration, process documentation, and translating technical needs into clear deliverables.</p></article>
-<article class="card"><h3>Content Strategy</h3><p>Documentation standards, information architecture, knowledge management, content organization, and lifecycle practices.</p></article>
-</div></section>
-<section class="section two-col"><div><h2 class="section-heading">Selected work</h2><p>Explore an interactive documentation sample built with MadCap Flare HTML5 and published as a browser-accessible guide.</p><p><a class="button" href="https://cmckerliesr.github.io/cost-workbook-interactive-guide/" target="_blank" rel="noopener">Open Cost Workbook Interactive Guide</a></p></div>
-<aside class="callout"><h2>My approach</h2><p>Good documentation connects subject-matter expertise with the needs of the people who must use the information. I focus on accuracy, clarity, consistency, traceability, and practical usability.</p></aside></section>
-<section class="section"><h2 class="section-heading">Explore the portfolio</h2><div class="grid">
-<article class="card"><h3>About</h3><p>Professional background, working approach, and documentation philosophy.</p><a class="card-link" href="about.html">About me →</a></article>
-<article class="card"><h3>Expertise</h3><p>Documentation disciplines, subject areas, tools, and methods.</p><a class="card-link" href="expertise.html">Explore expertise →</a></article>
-<article class="card"><h3>Contact</h3><p>Connect about technical writing, documentation, and business analysis opportunities.</p><a class="card-link" href="contact.html">Contact →</a></article>
-</div></section></div></main>
 
-<footer class="site-footer"><div class="footer-inner">
+<section class="hero">
+
+<div class="container" style="padding-top:0;padding-bottom:0">
+
+<div class="hero-content">
+
+<div class="hero-text">
+
+<p class="eyebrow">Professional Portfolio</p>
+
+<h1>Technical documentation that makes complex work clear, usable, and actionable.</h1>
+
+<p class="lead">
+I am a Senior Technical Writer and Business Analyst with 30+ years of experience supporting software, enterprise IT, cybersecurity, government, engineering, and manufactured products.
+</p>
+
+<div class="hero-actions">
+<a class="button" href="samples.html">Explore Work Samples</a>
+<a class="button secondary" href="experience.html">View Experience</a>
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="images/CraigSr.png"
+     alt="Craig McKerlie"
+     class="profile-photo">
+</div>
+
+</div>
+</div>
+</section>
+
+<div class="container">
+
+<section class="section">
+
+<h2 class="section-heading">A broad documentation background</h2>
+
+<div class="grid">
+
+<article class="card">
+<h3>Technical Writing</h3>
+<p>User guides, procedures, technical references, implementation documentation, and customer-facing content.</p>
+</article>
+
+<article class="card">
+<h3>Cybersecurity &amp; Compliance</h3>
+<p>Security and compliance documentation supporting NIST, FedRAMP, CMMC-related, and government IT environments.</p>
+</article>
+
+<article class="card">
+<h3>Business Analysis</h3>
+<p>Requirements gathering, stakeholder collaboration, process documentation, and translating technical needs into clear deliverables.</p>
+</article>
+
+<article class="card">
+<h3>Content Strategy</h3>
+<p>Documentation standards, information architecture, knowledge management, content organization, and lifecycle practices.</p>
+</article>
+
+</div>
+</section>
+
+<section class="section two-col">
+
+<div>
+<h2 class="section-heading">Selected work</h2>
+
+<p>Explore an interactive documentation sample built with MadCap Flare HTML5 and published as a browser-accessible guide.</p>
+
+<p>
+<a class="button" href="https://cmckerliesr.github.io/cost-workbook-interactive-guide/" target="_blank" rel="noopener">
+Open Cost Workbook Interactive Guide
+</a>
+</p>
+</div>
+
+<aside class="callout">
+<h2>My approach</h2>
+<p>Good documentation connects subject-matter expertise with the needs of the people who must use the information. I focus on accuracy, clarity, consistency, traceability, and practical usability.</p>
+</aside>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-heading">Explore the portfolio</h2>
+
+<div class="grid">
+
+<article class="card">
+<h3>About</h3>
+<p>Professional background, working approach, and documentation philosophy.</p>
+<a class="card-link" href="about.html">About me →</a>
+</article>
+
+<article class="card">
+<h3>Expertise</h3>
+<p>Documentation disciplines, subject areas, tools, and methods.</p>
+<a class="card-link" href="expertise.html">Explore expertise →</a>
+</article>
+
+<article class="card">
+<h3>Contact</h3>
+<p>Connect about technical writing, documentation, and business analysis opportunities.</p>
+<a class="card-link" href="contact.html">Contact →</a>
+</article>
+
+</div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-footer">
+
+<div class="footer-inner">
+
 <span>© Craig McKerlie · Professional Portfolio</span>
-<span><a href="mailto:cmckerliesr@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/craig-m-57081014/" target="_blank" rel="noopener">LinkedIn</a></span>
-</div></footer>
-</body></html>
+
+<span>
+<a href="mailto:cmckerliesr@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/craig-m-57081014/" target="_blank" rel="noopener">LinkedIn</a>
+</span>
+
+</div>
+</footer>
+
+</body>
+</html>
+
